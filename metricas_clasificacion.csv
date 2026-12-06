@@ -1,0 +1,4 @@
+Modelo,Accuracy,Precision,Recall,F1,ROC_AUC,F1_CV_media,F1_CV_desv,Archivo,Seleccionado
+Regresión Logística,0.6937,0.678,0.7273,0.7018,0.7552,0.6959,0.0447,Regresion_Logistica.joblib,False
+Árbol de Decisión,0.6937,0.6522,0.8182,0.7258,0.7506,0.7347,0.0525,Arbol_Decision_Clasificador.joblib,False
+Random Forest,0.7027,0.6897,0.7273,0.708,0.7906,0.7468,0.0337,Random_Forest_Clasificador.joblib,True

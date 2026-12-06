@@ -1,0 +1,4 @@
+Modelo,MAE,RMSE,R2,R2_CV_media,R2_CV_desv,Archivo,Seleccionado
+Regresión Lineal,1579.4847,2249.3955,0.6548,0.5732,0.1346,Regresion_Lineal.joblib,False
+Árbol de Decisión,1578.1202,2981.5739,0.3935,0.7011,0.1464,Arbol_Decision_Regresor.joblib,False
+Random Forest,919.0545,1839.0999,0.7692,0.7383,0.1595,Random_Forest_Regresor.joblib,True
