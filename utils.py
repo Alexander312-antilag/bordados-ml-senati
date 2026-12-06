@@ -18,8 +18,8 @@ MESES = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "
 
 @st.cache_data
 def cargar_datos():
-    return pd.read_csv(BASE / "Data" / "bordados_2026.csv", parse_dates=["fecha"])
-
+    df = pd.read_csv(BASE / "Data" / "bordados_2026.csv", parse_dates=["Fecha"])
+    return df
 
 @st.cache_resource
 def cargar_modelos(tipo: str):
